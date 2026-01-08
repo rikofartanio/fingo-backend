@@ -1,0 +1,12 @@
+# environment
+.env
+
+# build
+/bin
+/app
+
+# logs
+*.log
+
+# OS
+.DS_Store
